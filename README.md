@@ -1,4 +1,3 @@
-
 # Tabloid - Minimal Line Editor 
 
 A tiny, **line-based text editing experiment written in C**.

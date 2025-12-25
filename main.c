@@ -10,6 +10,7 @@ void edit_line(char* buffer, int current_line) {
          buffer = strchr(buffer, '\n') + 1;
     }
 
+
     char* line_end = strchr(buffer, '\n');
     char saved[1024] = {0}; // Temporary storage to preserve text after the edited line
     strcpy(saved, line_end);
